@@ -105,6 +105,15 @@ def style_base_layout():
              font-family: 'Outfit',sans-serif;
 
         }
+        
+        button {  # added to give a background color to the eye button for password fields..
+            border-radius: 1.5rem !important;
+            background-color: #5865F2 !important;
+            color: white !important;
+            padding: 10px 20px !important;
+            border: none !important;
+            transition: transform 0.25s ease-in-out !important;
+        }
 
         button[kind="primary"] {
             border-radius: 1.5rem !important;
