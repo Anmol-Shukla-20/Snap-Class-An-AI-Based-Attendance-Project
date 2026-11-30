@@ -73,13 +73,13 @@ def style_base_layout():
 
         /*Hide Top Bar of Streamlit... */
 
-        # #MainMenu,footer,header {
-        #     visibility: hidden
-        # }
+        #MainMenu,footer,header {
+            visibility: hidden
+        }
 
-        # .block-container {
-        #     padding-top:1.5rem !important
-        # }
+        .block-container {
+            padding-top:1.5rem !important
+        }
 
         h1 {
             font-family:'Climate Crisis',sans-serif !important;
@@ -124,7 +124,6 @@ def style_base_layout():
             transition: transform 0.25s ease-in-out !important;
             
         }
-
         
         button[kind="secondary"] {
             border-radius: 1.5rem !important;
@@ -149,7 +148,6 @@ def style_base_layout():
             transform: scale(1.05) !important
         }
 
- 
     </style>
     
     """, unsafe_allow_html=True)
