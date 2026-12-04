@@ -1,4 +1,4 @@
-# DEI Snap Class: An AI Attendance Platform
+# DEI Snap Class: An AI Attendance Web Application
 
 SnapClass is a Streamlit attendance app for students and teachers. It combines subject enrollment and attendance management with face-based student identification, and includes an optional voice-attendance workflow.
 
