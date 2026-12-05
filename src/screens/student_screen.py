@@ -32,7 +32,7 @@ def student_dashboard():
             st.header(f"""Welcome, {student_data['name']} """)
             if st.button("Logout",type="secondary",key="loginbackbtn", shortcut="control+backspace"):
                 st.session_state['is_logged_in'] = False
-                del st.session_state.teacher_data
+                del st.session_state.student_data
                 st.rerun()
 
     st.space()
@@ -62,7 +62,7 @@ def student_dashboard():
 
         stats_map[sid]['total'] +=1
 
-        if logs.get('is_present'):   # means the class has been conducted by the teacher....
+        if log.get('is_present'):   # means the class has been conducted by the teacher....
             stats_map[sid]["attended"] +=1
 
     cols = st.columns(2)
@@ -196,7 +196,7 @@ def student_screen():
                                 st.session_state.user_role = 'student'
                                 st.session_state.student_data = response_data[0]
                                 
-                                st.toast(f'Profile Created Successfully! Hii {student["name"]}👋')
+                                st.toast(f'Profile Created Successfully! Hii {"new_name"}👋')
                                 import time
                                 time.sleep(1)
                                 st.rerun()
