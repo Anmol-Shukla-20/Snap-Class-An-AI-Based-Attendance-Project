@@ -87,5 +87,3 @@ Streamlit prints a local URL (usually `http://localhost:8501`) that you can open
 
 - `requirements.txt` lists the Python dependencies.
 - `.gitignore` excludes local secrets, virtual environments, and Python cache files.
-- Test images or recordings should not be committed, especially if they contain identifiable people.
-- The database schema is managed in Supabase; it is not provisioned automatically by this app.
