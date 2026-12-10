@@ -86,4 +86,3 @@ Streamlit prints a local URL (usually `http://localhost:8501`) that you can open
 ## Repository notes
 
 - `requirements.txt` lists the Python dependencies.
-- `.gitignore` excludes local secrets, virtual environments, and Python cache files.
