@@ -81,7 +81,6 @@ Streamlit prints a local URL (usually `http://localhost:8501`) that you can open
 - Face and voice embeddings are biometric data. Get informed consent before collecting them, limit access to the database, and define a retention/deletion process appropriate for your users and applicable laws.
 - Never commit `.streamlit/secrets.toml`, `.env` files, API keys, passwords, or other credentials. Use Streamlit's Secrets settings for deployed apps.
 - Use a Supabase key appropriate for client-side application access, together with carefully configured Row Level Security (RLS) policies. Do not expose a service-role key in the app or repository.
-- This project should not be treated as the sole authority for consequential attendance decisions. Review recognition results and account for false matches and missed matches.
 
 ## Repository notes
 
